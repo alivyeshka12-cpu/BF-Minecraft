@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "betafast",
+  "version": "1.0.0",
+  "name": "BetaFAST",
+  "description": "Instant hot-reload for mod resources and classes via Ctrl + Delete or /olev betafast reload without restarting Minecraft.",
+  "authors": [
+    "olevyeshka",
+    "gemini 4 hydrogen"
+  ],
+  "contact": {
+    "sources": "https://modrinth.com"
+  },
+  "license": "MIT",
+  "icon": "assets/betafast/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.betafast.BetaFastMod"
+    ],
+    "client": [
+      "com.example.betafast.BetaFastClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
